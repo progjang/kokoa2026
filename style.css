@@ -1,0 +1,47 @@
+@import "components/css/status-bar.css";
+
+:root {
+    --kokoa-grey-color: rgba(0,0,0,0.2);
+}
+
+header {
+    margin-top: 50px;
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+header span {
+    font-size: 24px;
+    font-weight: 500;
+}
+header p {
+    color: rgba(0,0,0, 0.5);
+}
+
+
+main .login-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+main form input{
+    color: rgba(0,0,0,0.5);
+    width: 70%;
+    padding: 15px;
+    border: none;
+    border-bottom: 1px solid var(--kokoa-grey-color);
+
+}
+
+main .login-form__btn {
+    display: block;
+    text-decoration: none;
+    padding: 10px;
+    background-color: rgb(235, 235, 235);
+    margin: 10px;
+    color: black;
+    text-align: center;
+    width: 70%;
+
+}
